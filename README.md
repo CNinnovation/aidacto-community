@@ -16,3 +16,5 @@ This repository is intended to keep the conversation open and visible for everyo
 ## Related website information
 
 The aiDACTO website at https://www.aidacto.com highlights the platform, tutorials, roadmap, and current preview updates. The community repository complements that public-facing content by making discussions and feature requests visible in one place.
+
+![aiDACTO logo](aiDACTO-symbol-512.webp)
