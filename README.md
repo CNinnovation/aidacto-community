@@ -1,4 +1,4 @@
-# aidacto-community
+# aiDACTO
 
 This repository is the public community space for aiDACTO discussions, feature requests, experiences, and announcements.
 
